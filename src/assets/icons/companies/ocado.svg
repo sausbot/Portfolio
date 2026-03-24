@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Grid warehouse floor -->
+  <rect x="15" y="70" width="90" height="36" rx="2"/>
+  <line x1="15" y1="82" x2="105" y2="82"/>
+  <line x1="15" y1="94" x2="105" y2="94"/>
+  <line x1="37" y1="70" x2="37" y2="106"/>
+  <line x1="60" y1="70" x2="60" y2="106"/>
+  <line x1="83" y1="70" x2="83" y2="106"/>
+  <!-- Small bot on top -->
+  <rect x="44" y="54" width="32" height="20" rx="4"/>
+  <rect x="48" y="42" width="8" height="14" rx="2"/>
+  <rect x="64" y="42" width="8" height="14" rx="2"/>
+  <!-- Bot wheels -->
+  <circle cx="48" cy="74" r="4" fill="white" stroke="#111"/>
+  <circle cx="72" cy="74" r="4" fill="white" stroke="#111"/>
+  <!-- Signal lines -->
+  <path d="M60 42 Q55 32 50 28" stroke-dasharray="2,2"/>
+  <path d="M60 42 Q65 32 70 28" stroke-dasharray="2,2"/>
+</svg>
