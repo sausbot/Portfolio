@@ -11,6 +11,7 @@ import bleSearchIcon from '../assets/icons/projects/ble-search.svg';
 import cpapIcon from '../assets/icons/projects/cpap-system.svg';
 import gestureLightIcon from '../assets/icons/projects/gesture-light.svg';
 import turtlebotIcon from '../assets/icons/projects/turtlebot.svg';
+import momifyIcon from '../assets/icons/projects/momify.svg';
 
 export const companies: Company[] = [
   {
@@ -56,8 +57,8 @@ export const projects: Project[] = [
     id: 'maze-traveller',
     title: 'Maze Traveller',
     description:
-      'Autonomous robot navigation through unknown mazes using sensor fusion and path planning algorithms.',
-    techTags: ['Python', 'ROS', 'SLAM', 'A*'],
+      'An autonomous line following robot that traverses through a maze.',
+    techTags: ['Arduino', 'Mobile Robots', 'Search & Rescue', 'Prototyping', 'Fabrication'],
     iconSrc: mazeTravellerIcon,
     defaultPosition: { x: -340, y: -130 },
   },
@@ -65,8 +66,8 @@ export const projects: Project[] = [
     id: 'handlebar',
     title: 'HandleBar',
     description:
-      'Smart handlebar system for bicycles with integrated sensors for navigation and safety feedback.',
-    techTags: ['C++', 'Arduino', 'Sensors', 'Embedded'],
+      'A stroke rehabilitation device that maps rehabilitative exercises to phone controls via Arduino sensors and a custom Android app.',
+    techTags: ['Arduino', 'Android', 'SolidWorks', 'Fusion 360', '3D Printing', 'Interaction Design'],
     iconSrc: handlebarIcon,
     defaultPosition: { x: 0, y: -200 },
   },
@@ -74,17 +75,17 @@ export const projects: Project[] = [
     id: 'ble-search',
     title: 'BLE Search',
     description:
-      'Bluetooth Low Energy scanning and localization tool for indoor positioning and asset tracking.',
-    techTags: ['Python', 'BLE', 'Signal Processing'],
+      'Undergraduate thesis: an Indoor Positioning System using BLE-tagged wristbands and Raspberry Pi to localize elderly patrons for robot path planning in a long-term care facility.',
+    techTags: ['Python', 'BLE', 'Raspberry Pi', 'Indoor Positioning', 'Signal Processing'],
     iconSrc: bleSearchIcon,
     defaultPosition: { x: 330, y: -120 },
   },
   {
     id: 'cpap-system',
-    title: 'CPAP System',
+    title: 'Exhale',
     description:
-      'Low-cost CPAP device designed for resource-limited settings with real-time pressure monitoring.',
-    techTags: ['C', 'Embedded', 'Medical Devices', 'Hardware'],
+      'Capstone project redesigning a CPAP device for treating Sleep Apnea with a streamlined, user-friendly form factor to improve patient compliance.',
+    techTags: ['SolidWorks', '3D Printing', 'Rapid Prototyping', 'Biomedical', 'Mechanical Engineering', 'Mechatronics'],
     iconSrc: cpapIcon,
     defaultPosition: { x: -310, y: 140 },
   },
@@ -92,8 +93,8 @@ export const projects: Project[] = [
     id: 'gesture-light',
     title: 'Gesture Light',
     description:
-      'Gesture-controlled lighting system using computer vision to detect hand poses in real time.',
-    techTags: ['Python', 'OpenCV', 'MediaPipe', 'Raspberry Pi'],
+      'A gesture controlled mobile robot for visualizing American Sign Language.',
+    techTags: ['Mobile Robots', 'Embedded Systems', 'Microcontrollers', 'Sensors', 'Haptics'],
     iconSrc: gestureLightIcon,
     defaultPosition: { x: 50, y: 200 },
   },
@@ -101,9 +102,18 @@ export const projects: Project[] = [
     id: 'turtlebot',
     title: 'TurtleBot',
     description:
-      'Autonomous navigation and obstacle avoidance implementation on a TurtleBot platform using ROS.',
-    techTags: ['Python', 'ROS', 'Gazebo', 'Lidar'],
+      'Programmed a TurtleBot to navigate unknown environments, combining a Nearest Neighbour path planner with FLANN-based image recognition to identify and deduplicate cereal box labels.',
+    techTags: ['C++', 'ROS', 'Gazebo', 'OpenCV', 'Mapping & Localization', 'Mobile Robotics'],
     iconSrc: turtlebotIcon,
     defaultPosition: { x: 320, y: 160 },
+  },
+  {
+    id: 'momify',
+    title: 'Momify',
+    description:
+      'A voice assistant designed to help new mothers manage their sleep, developed as part of a Human Computer Interaction course at the University of Zurich.',
+    techTags: ['UX Design', 'Interaction Design', 'Prototyping', 'Health & Wellness'],
+    iconSrc: momifyIcon,
+    defaultPosition: { x: -80, y: 220 },
   },
 ];
